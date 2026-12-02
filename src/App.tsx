@@ -109,7 +109,14 @@ export function App() {
     } catch {
       // Ignore storage errors
     }
-  }, [darkMode]);
+
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) {
+      const color =
+        phase === 'speaking' ? '#121210' : darkMode ? '#0E0E0D' : '#FAF8F5';
+      meta.setAttribute('content', color);
+    }
+  }, [darkMode, phase]);
 
   // Smoothly slide difficulty pill thumb on selection change
   useEffect(() => {
