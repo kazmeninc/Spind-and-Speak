@@ -36,8 +36,6 @@ body {
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  overflow-x: hidden;
-  overscroll-behavior: none;
 }
 
 button,
@@ -88,7 +86,7 @@ button,
   background-color: var(--bg);
   display: grid;
   place-items: center;
-  pointer-events: all;
+  pointer-events: none;
 }
 
 .intro-center {
@@ -200,9 +198,10 @@ button,
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding: 0 32px 36px;
+  padding: 0 32px 56px;
   background-color: var(--bg);
   color: var(--ink);
+  overflow-x: clip;
   transition: background-color 340ms var(--ease-out),
     color 340ms var(--ease-out);
 }
@@ -1252,31 +1251,40 @@ button,
 /* ---------- Responsive (Mobile-Native) ---------- */
 @media (max-width: 768px) {
   :root {
-    --row-h: 64px;
+    --row-h: 76px;
   }
 
   .site-shell {
     padding: env(safe-area-inset-top, 0px)
-      max(16px, env(safe-area-inset-right, 0px))
-      calc(32px + env(safe-area-inset-bottom, 0px))
-      max(16px, env(safe-area-inset-left, 0px));
+      max(14px, env(safe-area-inset-right, 0px))
+      calc(36px + env(safe-area-inset-bottom, 0px))
+      max(14px, env(safe-area-inset-left, 0px));
   }
 
   .site-header {
-    padding: 12px 0;
+    padding: 10px 0;
   }
 
   .brand-logo-img {
-    height: 60px;
-    margin: -8px 0;
+    height: 48px;
+    margin: -4px 0;
+  }
+
+  .site-main {
+    padding-top: 4px;
+  }
+
+  .hero-block {
+    margin-bottom: 12px;
   }
 
   .control-dock {
     width: 100%;
-    border-radius: 16px;
-    padding: 8px 10px;
-    gap: 8px;
+    border-radius: 14px;
+    padding: 6px 8px;
+    gap: 6px;
     justify-content: space-between;
+    margin-bottom: 12px;
   }
 
   .dock-select-pill {
@@ -1307,13 +1315,39 @@ button,
     display: none;
   }
 
+  /* 3-row viewport on mobile so Spin & Start buttons stay visible above the fold */
+  .roller-stage {
+    margin-bottom: 14px;
+  }
+
+  .roller-viewport {
+    height: calc(var(--row-h) * 3);
+  }
+
+  .roller-strip {
+    margin-top: calc(var(--row-h) * -1);
+  }
+
   .roller-row {
-    padding: 0 14px;
+    padding: 0 12px;
+  }
+
+  .roller-row.is-selected .roller-prompt {
+    font-size: 1.06rem;
+    line-height: 1.24;
+    -webkit-line-clamp: 3;
+  }
+
+  .result-meta-row {
+    margin-bottom: 12px;
+    font-size: 0.72rem;
   }
 
   .result-actions-bar {
     flex-direction: column;
     align-items: stretch;
+    gap: 12px;
+    padding-top: 12px;
   }
 
   .result-btns {
@@ -1341,11 +1375,12 @@ button,
   }
 
   .hero-title {
-    font-size: 2rem;
+    font-size: 1.85rem;
   }
 
   .hero-copy {
-    font-size: 0.88rem;
+    font-size: 0.84rem;
+    margin-top: 6px;
   }
 
   .spin-action-row {
