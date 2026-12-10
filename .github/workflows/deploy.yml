@@ -32,6 +32,11 @@ jobs:
 
       - name: Build
         run: npm run build
+        env:
+          # Optional repository variable (Settings > Secrets and variables >
+          # Actions > Variables). Unset = the site runs in guest mode with no
+          # account features. This is a public URL, never a secret.
+          VITE_API_BASE_URL: ${{ vars.VITE_API_BASE_URL }}
 
       - name: Setup Pages
         uses: actions/configure-pages@v5

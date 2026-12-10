@@ -29,7 +29,7 @@ export function getFilteredPool(
   surpriseMode: boolean
 ): Topic[] {
   if (surpriseMode) {
-    // Surprise mode draws from the entire 224+ topic bank, with 2x weight on Wildcard topics
+    // Surprise mode draws from the entire topic bank, with 2x weight on Wildcard topics
     const wildcards = TOPICS.filter((t) => t.difficulty === 'Wildcard');
     return [...TOPICS, ...wildcards];
   }

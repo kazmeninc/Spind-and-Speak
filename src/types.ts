@@ -15,6 +15,7 @@ export const CATEGORIES = [
   'Current Affairs',
   'Abstract & Imagination',
   'Controversial Discussions',
+  'Humor & Fun',
 ] as const;
 
 export type Category = (typeof CATEGORIES)[number];

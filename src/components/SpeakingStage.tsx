@@ -24,6 +24,19 @@ interface SpeakingStageProps {
   onChangeDuration: (mins: number) => void;
   onFinishSession: (minutes: number) => void;
   onBackToRoller: () => void;
+  /**
+   * Timer lifecycle notifications (used to mirror the session to the server).
+   * The timer never waits on these.
+   *   onTimerRun(fresh, minutes): the clock started. `fresh` = from the top
+   *     (first start, after a reset, a duration change or a finished countdown);
+   *     otherwise it is a resume from pause.
+   */
+  onTimerRun?: (fresh: boolean, minutes: number) => void;
+  onTimerPause?: () => void;
+  onTimerReset?: (reason: 'reset' | 'duration_changed') => void;
+  onTimerComplete?: () => void;
+  /** Short status line under the controls, e.g. where this session is saved. */
+  saveNote?: string;
 }
 
 type TimerStatus = 'idle' | 'running' | 'paused' | 'completed';
@@ -36,6 +49,11 @@ export const SpeakingStage: React.FC<SpeakingStageProps> = ({
   onChangeDuration,
   onFinishSession,
   onBackToRoller,
+  onTimerRun,
+  onTimerPause,
+  onTimerReset,
+  onTimerComplete,
+  saveNote,
 }) => {
   const totalMs = durationMinutes * 60 * 1000;
   const [remainingMs, setRemainingMs] = useState<number>(totalMs);
@@ -45,8 +63,19 @@ export const SpeakingStage: React.FC<SpeakingStageProps> = ({
   const endTimeRef = useRef<number>(Date.now() + totalMs);
   const completedFiredRef = useRef<boolean>(false);
   const lastWholeSecRef = useRef<number>(Math.ceil(totalMs / 1000));
+  // Latest callbacks, readable from effects without re-subscribing them.
+  const callbacksRef = useRef({ onTimerReset, onTimerComplete });
+  callbacksRef.current = { onTimerReset, onTimerComplete };
+  // True when the next start must count as a brand-new attempt.
+  const needsFreshRunRef = useRef<boolean>(false);
+  const previousDurationRef = useRef<number>(durationMinutes);
 
   useEffect(() => {
+    if (previousDurationRef.current !== durationMinutes) {
+      previousDurationRef.current = durationMinutes;
+      needsFreshRunRef.current = true;
+      callbacksRef.current.onTimerReset?.('duration_changed');
+    }
     const ms = durationMinutes * 60 * 1000;
     setRemainingMs(ms);
     endTimeRef.current = Date.now() + ms;
@@ -74,6 +103,7 @@ export const SpeakingStage: React.FC<SpeakingStageProps> = ({
         completedFiredRef.current = true;
         setStatus('completed');
         soundEngine.playTimerComplete();
+        callbacksRef.current.onTimerComplete?.();
       }
     };
 
@@ -107,10 +137,15 @@ export const SpeakingStage: React.FC<SpeakingStageProps> = ({
       completedFiredRef.current = false;
       setStatus('running');
       soundEngine.playTimerStart();
+      needsFreshRunRef.current = false;
+      onTimerRun?.(true, durationMinutes);
       return;
     }
+    const fresh = needsFreshRunRef.current || status !== 'paused';
+    needsFreshRunRef.current = false;
     endTimeRef.current = Date.now() + remainingMs;
     setStatus('running');
+    onTimerRun?.(fresh, durationMinutes);
   };
 
   const handlePause = () => {
@@ -118,6 +153,7 @@ export const SpeakingStage: React.FC<SpeakingStageProps> = ({
     const left = Math.max(0, endTimeRef.current - Date.now());
     setRemainingMs(left);
     setStatus('paused');
+    onTimerPause?.();
   };
 
   const handleReset = () => {
@@ -134,6 +170,8 @@ export const SpeakingStage: React.FC<SpeakingStageProps> = ({
     lastWholeSecRef.current = Math.ceil(ms / 1000);
     completedFiredRef.current = false;
     setStatus('idle');
+    needsFreshRunRef.current = true;
+    onTimerReset?.('reset');
   };
 
   const totalSeconds = Math.ceil(remainingMs / 1000);
@@ -265,6 +303,8 @@ export const SpeakingStage: React.FC<SpeakingStageProps> = ({
           Finish session
         </button>
       </div>
+
+      {saveNote && <p className="speaking-save-note">{saveNote}</p>}
     </section>
   );
 };

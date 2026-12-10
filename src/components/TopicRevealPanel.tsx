@@ -1,7 +1,7 @@
 import React, { useRef } from 'react';
 import gsap from 'gsap';
 import { useGSAP } from '@gsap/react';
-import { Mic, RotateCw } from 'lucide-react';
+import { Heart, Mic, RotateCw } from 'lucide-react';
 import { SpeakingLens, Topic } from '../types';
 import { soundEngine } from '../utils/soundEngine';
 
@@ -22,6 +22,9 @@ interface TopicRevealPanelProps {
   onSelectMinutes: (mins: number) => void;
   onStartSpeaking: () => void;
   onSpinAgain: () => void;
+  /** Signed-in only: whether this topic is a favorite. Omit to hide the button. */
+  isFavorite?: boolean;
+  onToggleFavorite?: () => void;
 }
 
 const PRESETS = [1, 2, 3, 5];
@@ -32,6 +35,8 @@ export const TopicRevealPanel: React.FC<TopicRevealPanelProps> = ({
   onSelectMinutes,
   onStartSpeaking,
   onSpinAgain,
+  isFavorite,
+  onToggleFavorite,
 }) => {
   const panelRef = useRef<HTMLElement>(null);
 
@@ -80,6 +85,22 @@ export const TopicRevealPanel: React.FC<TopicRevealPanelProps> = ({
         >
           Research topic ↗
         </a>
+        {onToggleFavorite && (
+          <button
+            type="button"
+            className={`favorite-btn ${isFavorite ? 'is-active' : ''}`}
+            onClick={() => {
+              soundEngine.playButtonClick();
+              onToggleFavorite();
+            }}
+            aria-pressed={Boolean(isFavorite)}
+            aria-label={isFavorite ? 'Remove from favorites' : 'Save to favorites'}
+            title={isFavorite ? 'Remove from favorites' : 'Save to favorites'}
+          >
+            <Heart className="w-3.5 h-3.5" fill={isFavorite ? 'currentColor' : 'none'} />
+            <span>{isFavorite ? 'Saved' : 'Save'}</span>
+          </button>
+        )}
       </div>
 
       <div className="result-actions-bar reveal-stagger">

@@ -18,7 +18,7 @@
 
 **SPIN & SPEAK** replaces generic prompt lists with a tactile, single-roller speaking stage. Pick a category and difficulty (or engage **Surprise**), hit **Spin** (or press `Space`), watch the vertical stream accelerate and coast down onto a random prompt, and step straight into a distraction-free speaking timer.
 
-Zero backend, zero external APIs, zero sign-in—runs 100% in the browser.
+The app runs 100% in the browser with no sign-in. An optional backend ([`backend/`](backend/README.md)) adds accounts, saved sessions, favorites, streaks and achievements. Build with `VITE_API_BASE_URL` set to switch those on; without it the app is the same guest-only experience as before.
 
 ---
 
@@ -28,8 +28,8 @@ Zero backend, zero external APIs, zero sign-in—runs 100% in the browser.
   - Driven by GSAP (`useGSAP`) directly on DOM refs for smooth 60 FPS motion without React re-renders during spins.
   - High-velocity launch, motion-blur envelope, suspenseful `power4.out` coast-down, and a crisp lock-in settle onto the center selection band.
   - Respects `prefers-reduced-motion` with a clean fade/settle fallback.
-- **224 Curated Speaking Prompts**
-  - 16 categories (14 prompts each), spanning *Technology & AI*, *AI & Future*, *Psychology*, *Philosophy*, *Society & Culture*, *Business & Entrepreneurship*, *Personal Development*, *Relationships*, *Education*, *Science*, *Environment*, *Creativity*, *Leadership*, *Current Affairs*, *Abstract & Imagination*, and *Controversial Discussions*.
+- **254 Curated Speaking Prompts**
+  - 17 categories, spanning *Technology & AI*, *AI & Future*, *Psychology*, *Philosophy*, *Society & Culture*, *Business & Entrepreneurship*, *Personal Development*, *Relationships*, *Education*, *Science*, *Environment*, *Creativity*, *Leadership*, *Current Affairs*, *Abstract & Imagination*, *Controversial Discussions*, and **Humor & Fun** — a 30-prompt funny bank (motivate a houseplant, eulogise a phone charger, settle the hot-dog question). The other categories have 14 prompts each.
   - 4 difficulty levels (**Easy**, **Medium**, **Hard**, **Wildcard**) plus **Surprise** mode (2× Wildcard weighting across the full bank).
   - Anti-repeat session memory ensures you won't see the same prompt twice until the filtered pool is exhausted.
   - Includes a one-click **Research topic ↗** link on reveal so you can quickly look up an unfamiliar subject before starting the clock.
@@ -80,13 +80,20 @@ npm run preview
 ├── .github/workflows/deploy.yml   # Automated GitHub Pages deployment
 ├── assets/
 │   └── Spin & Speak_ Own the Stage.png
+├── backend/                       # FastAPI + PostgreSQL API (see backend/README.md)
+├── landing.html                   # Landing page (playable roller, live clock)
+├── landing-assets/                # Landing page CSS and JS
 ├── src/
+│   ├── api/
+│   │   └── client.ts              # Typed API client with JWT auth
+│   ├── hooks/
+│   │   └── useSessionSync.ts      # Mirrors the timer to a server-side session
 │   ├── components/
 │   │   ├── TopicRoller.tsx        # GSAP 60fps vertical topic roller
 │   │   ├── TopicRevealPanel.tsx   # Metadata, research link, and timer presets
 │   │   └── SpeakingStage.tsx      # Focused dark-stage countdown timer
 │   ├── data/
-│   │   └── topics.ts              # 224 curated prompts across 16 categories
+│   │   └── topics.ts              # 254 curated prompts across 17 categories
 │   ├── utils/
 │   │   ├── topicEngine.ts         # Filtered pool & anti-repeat selection logic
 │   │   └── soundEngine.ts         # Local Web Audio API synthesizer
@@ -95,6 +102,25 @@ npm run preview
 │   └── types.ts                   # Shared TypeScript definitions
 └── vite.config.ts                 # Relative base ('./') for static hosting
 ```
+
+---
+
+## Backend (optional)
+
+A production-ready API lives in [`backend/`](backend/README.md): FastAPI, async SQLAlchemy, PostgreSQL, Alembic, JWT auth with rotating refresh tokens, a server-side random topic engine with no-repeat selection, server-timed speaking sessions, statistics, streaks and achievements.
+
+```bash
+cd backend
+cp .env.example .env
+docker compose up --build                     # API on http://localhost:8000, docs at /docs
+docker compose --profile test run --rm test   # automated tests
+```
+
+To connect the app locally, create `.env.local` in the repo root with `VITE_API_BASE_URL=http://localhost:8000` and run `npm run dev`. The app is at <http://localhost:5173/> and the landing page at <http://localhost:5173/landing.html> (open it through the dev server: its scripts are modules, which browsers do not run from a `file://` path).
+
+- [`backend/README.md`](backend/README.md) — architecture, schema, deployment
+- [`backend/docs/API.md`](backend/docs/API.md) — endpoint reference
+- [`backend/docs/FRONTEND_INTEGRATION.md`](backend/docs/FRONTEND_INTEGRATION.md) — connecting this frontend (set `VITE_API_BASE_URL`)
 
 ---
 

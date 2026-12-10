@@ -5,3 +5,14 @@ dist
 *.tsbuildinfo
 .agents/
 skills-lock.json
+
+# Local environment files (never commit secrets)
+.env
+.env.*
+!.env.example
+
+# Design-skill working state (local tool data, not project source)
+.taste-skill/
+
+# Design-review screenshots (local tool output)
+shots/
