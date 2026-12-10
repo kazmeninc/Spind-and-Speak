@@ -1,0 +1,72 @@
+# Local development stack: PostgreSQL + API.
+#
+#   cp .env.example .env
+#   docker compose up --build            # API on http://localhost:8000
+#   docker compose run --rm test         # run the automated test suite
+#
+# Values come from .env (never committed); the defaults below are for local
+# development only.
+name: spin-speak
+
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-spin}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-spin_dev_password}
+      POSTGRES_DB: ${POSTGRES_DB:-spin_speak}
+    ports:
+      - "127.0.0.1:${POSTGRES_PORT:-5432}:5432"   # loopback only
+    volumes:
+      - pgdata:/var/lib/postgresql/data           # persistent storage
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  api:
+    build:
+      context: .
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      APP_ENV: ${APP_ENV:-development}
+      DATABASE_URL: postgresql+asyncpg://${POSTGRES_USER:-spin}:${POSTGRES_PASSWORD:-spin_dev_password}@db:5432/${POSTGRES_DB:-spin_speak}
+      JWT_SECRET: ${JWT_SECRET:-insecure-dev-secret-change-me-0123456789abcdef}
+      ACCESS_TOKEN_EXPIRE_MINUTES: ${ACCESS_TOKEN_EXPIRE_MINUTES:-15}
+      REFRESH_TOKEN_EXPIRE_DAYS: ${REFRESH_TOKEN_EXPIRE_DAYS:-30}
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:5173}
+      RATE_LIMIT_ENABLED: ${RATE_LIMIT_ENABLED:-true}
+      RATE_LIMIT_AUTH_PER_MINUTE: ${RATE_LIMIT_AUTH_PER_MINUTE:-10}
+      SEED_ON_START: ${SEED_ON_START:-true}
+      WEB_CONCURRENCY: ${WEB_CONCURRENCY:-1}
+      FORWARDED_ALLOW_IPS: ${FORWARDED_ALLOW_IPS:-127.0.0.1}
+    ports:
+      - "${API_PORT:-8000}:8000"
+
+  # Test runner: same image plus dev dependencies, against a SEPARATE database
+  # (spin_speak_test) that the test suite creates and owns.
+  test:
+    profiles: ["test"]
+    build:
+      context: .
+      args:
+        INSTALL_DEV: "true"
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      APP_ENV: test
+      TEST_DATABASE_URL: postgresql+asyncpg://${POSTGRES_USER:-spin}:${POSTGRES_PASSWORD:-spin_dev_password}@db:5432/spin_speak_test
+      JWT_SECRET: test-only-secret-not-used-anywhere-else-0123456789
+    volumes:
+      - ./:/app
+    user: root
+    command: ["pytest", "-q"]
+
+volumes:
+  pgdata:

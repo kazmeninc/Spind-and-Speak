@@ -1,0 +1,19 @@
+[
+  {"id": 1, "prefix": "tech", "name": "Technology & AI", "slug": "technology-ai", "icon": "cpu", "description": "How everyday technology shapes the way we live, work and think."},
+  {"id": 2, "prefix": "aif", "name": "Artificial Intelligence & Future", "slug": "artificial-intelligence-future", "icon": "bot", "description": "Where intelligent machines are taking us, and what we want from that future."},
+  {"id": 3, "prefix": "psy", "name": "Psychology", "slug": "psychology", "icon": "brain", "description": "The habits, biases and emotions behind how people actually behave."},
+  {"id": 4, "prefix": "phi", "name": "Philosophy", "slug": "philosophy", "icon": "scale", "description": "Big questions about meaning, truth, ethics and how to live."},
+  {"id": 5, "prefix": "soc", "name": "Society & Culture", "slug": "society-culture", "icon": "users", "description": "The norms, traditions and shifts that shape how we live together."},
+  {"id": 6, "prefix": "biz", "name": "Business & Entrepreneurship", "slug": "business-entrepreneurship", "icon": "briefcase", "description": "Building companies, making decisions and creating value."},
+  {"id": 7, "prefix": "dev", "name": "Personal Development", "slug": "personal-development", "icon": "trending-up", "description": "Growth, discipline, habits and becoming who you want to be."},
+  {"id": 8, "prefix": "rel", "name": "Relationships", "slug": "relationships", "icon": "heart-handshake", "description": "Friendship, family, love and the art of getting along."},
+  {"id": 9, "prefix": "edu", "name": "Education", "slug": "education", "icon": "graduation-cap", "description": "How we learn, what we teach and what school is really for."},
+  {"id": 10, "prefix": "sci", "name": "Science", "slug": "science", "icon": "flask-conical", "description": "Discovery, evidence and the ideas that changed how we see the world."},
+  {"id": 11, "prefix": "env", "name": "Environment", "slug": "environment", "icon": "leaf", "description": "Climate, nature and our responsibility to the planet."},
+  {"id": 12, "prefix": "cre", "name": "Creativity", "slug": "creativity", "icon": "palette", "description": "Art, imagination and the craft of making new things."},
+  {"id": 13, "prefix": "ldr", "name": "Leadership", "slug": "leadership", "icon": "flag", "description": "Influence, responsibility and bringing out the best in others."},
+  {"id": 14, "prefix": "cur", "name": "Current Affairs", "slug": "current-affairs", "icon": "newspaper", "description": "The debates and developments shaping the world right now."},
+  {"id": 15, "prefix": "abs", "name": "Abstract & Imagination", "slug": "abstract-imagination", "icon": "sparkles", "description": "Thought experiments and what-ifs that stretch abstract thinking."},
+  {"id": 16, "prefix": "con", "name": "Controversial Discussions", "slug": "controversial-discussions", "icon": "swords", "description": "Divisive questions built for debate: take a side and defend it."},
+  {"id": 17, "prefix": "hum", "name": "Humor & Fun", "slug": "humor-fun", "icon": "laugh", "description": "The funny bank: absurd, playful prompts for practising timing, delivery and comic confidence."}
+]

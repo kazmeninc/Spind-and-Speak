@@ -1,0 +1,14 @@
+[
+  {"code": "first_spin", "name": "First Spin", "description": "Spin the roller and land on your first topic.", "icon": "dices", "metric": "topics_spun", "threshold": 1},
+  {"code": "first_completed_session", "name": "First Completed Session", "description": "Finish your first speaking session.", "icon": "mic", "metric": "completed_sessions", "threshold": 1},
+  {"code": "five_sessions_completed", "name": "Five Sessions Completed", "description": "Complete five speaking sessions.", "icon": "medal", "metric": "completed_sessions", "threshold": 5},
+  {"code": "twenty_five_sessions_completed", "name": "Stage Regular", "description": "Complete twenty-five speaking sessions.", "icon": "award", "metric": "completed_sessions", "threshold": 25},
+  {"code": "three_day_streak", "name": "Three-Day Streak", "description": "Complete a session three days in a row.", "icon": "flame", "metric": "longest_streak", "threshold": 3},
+  {"code": "seven_day_streak", "name": "Seven-Day Streak", "description": "Complete a session seven days in a row.", "icon": "flame", "metric": "longest_streak", "threshold": 7},
+  {"code": "thirty_day_streak", "name": "Thirty-Day Streak", "description": "Complete a session thirty days in a row.", "icon": "flame", "metric": "longest_streak", "threshold": 30},
+  {"code": "ten_topics_explored", "name": "Ten Topics Explored", "description": "Land on ten different topics.", "icon": "compass", "metric": "topics_explored", "threshold": 10},
+  {"code": "fifty_topics_explored", "name": "Fifty Topics Explored", "description": "Land on fifty different topics.", "icon": "map", "metric": "topics_explored", "threshold": 50},
+  {"code": "consistent_speaker", "name": "Consistent Speaker", "description": "Complete a session on ten different days.", "icon": "calendar-check", "metric": "active_days", "threshold": 10},
+  {"code": "category_explorer", "name": "Category Explorer", "description": "Complete sessions in eight different categories.", "icon": "layout-grid", "metric": "categories_explored", "threshold": 8},
+  {"code": "hour_on_stage", "name": "An Hour on Stage", "description": "Accumulate one hour of completed speaking time.", "icon": "clock", "metric": "total_speaking_seconds", "threshold": 3600}
+]

@@ -1,0 +1,1780 @@
+[
+  {
+    "slug": "tech-01",
+    "title": "Why the best technology is the kind you completely forget you are using.",
+    "category": "technology-ai",
+    "difficulty": "Easy",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "tech-02",
+    "title": "Has the smartphone made us more connected or merely more reachable?",
+    "category": "technology-ai",
+    "difficulty": "Easy",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "tech-03",
+    "title": "The hidden environmental and human cost of instant one-click convenience.",
+    "category": "technology-ai",
+    "difficulty": "Medium",
+    "challenge_type": "Persuade"
+  },
+  {
+    "slug": "tech-04",
+    "title": "Why friction in software design is sometimes a feature, not a bug.",
+    "category": "technology-ai",
+    "difficulty": "Hard",
+    "challenge_type": "Reframe"
+  },
+  {
+    "slug": "tech-05",
+    "title": "If you could delete one digital habit from society overnight, which would create the biggest positive ripple?",
+    "category": "technology-ai",
+    "difficulty": "Easy",
+    "challenge_type": "Persuade"
+  },
+  {
+    "slug": "tech-06",
+    "title": "How recommendation algorithms quietly narrow our curiosity while claiming to expand it.",
+    "category": "technology-ai",
+    "difficulty": "Medium",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "tech-07",
+    "title": "The right to be forgotten in an era where the internet archives every mistake.",
+    "category": "technology-ai",
+    "difficulty": "Hard",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "tech-08",
+    "title": "Why analog tools like paper notebooks and vinyl records are thriving in a hyper-digital world.",
+    "category": "technology-ai",
+    "difficulty": "Easy",
+    "challenge_type": "Storytell"
+  },
+  {
+    "slug": "tech-09",
+    "title": "When does personalization cross the line from helpful anticipation to subtle manipulation?",
+    "category": "technology-ai",
+    "difficulty": "Medium",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "tech-10",
+    "title": "Are we building tools that extend human capability, or crutches that atrophy it?",
+    "category": "technology-ai",
+    "difficulty": "Hard",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "tech-11",
+    "title": "Pitch a piece of everyday hardware from 1995 that modern tech still has not beaten.",
+    "category": "technology-ai",
+    "difficulty": "Wildcard",
+    "challenge_type": "Persuade"
+  },
+  {
+    "slug": "tech-12",
+    "title": "The unspoken social contract of notifications: who owns your attention?",
+    "category": "technology-ai",
+    "difficulty": "Medium",
+    "challenge_type": "Reframe"
+  },
+  {
+    "slug": "tech-13",
+    "title": "Why open-source collaboration remains one of humanity’s most underrated inventions.",
+    "category": "technology-ai",
+    "difficulty": "Medium",
+    "challenge_type": "Inspire"
+  },
+  {
+    "slug": "tech-14",
+    "title": "Design a digital Sabbath: what happens to a mind after 72 hours without a screen?",
+    "category": "technology-ai",
+    "difficulty": "Wildcard",
+    "challenge_type": "Storytell"
+  },
+  {
+    "slug": "aif-01",
+    "title": "In a world where AI can generate anything, what makes human imperfection valuable?",
+    "category": "artificial-intelligence-future",
+    "difficulty": "Medium",
+    "challenge_type": "Inspire"
+  },
+  {
+    "slug": "aif-02",
+    "title": "Should AI systems be required to disclose when they are speaking to a human, or should humans adapt?",
+    "category": "artificial-intelligence-future",
+    "difficulty": "Easy",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "aif-03",
+    "title": "What happens to human ambition when the cost of intelligence drops to near zero?",
+    "category": "artificial-intelligence-future",
+    "difficulty": "Hard",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "aif-04",
+    "title": "Why taste, judgment, and problem-framing will matter more than raw technical execution.",
+    "category": "artificial-intelligence-future",
+    "difficulty": "Medium",
+    "challenge_type": "Persuade"
+  },
+  {
+    "slug": "aif-05",
+    "title": "Could an AI ever deserve moral consideration, and how would we know when that threshold is crossed?",
+    "category": "artificial-intelligence-future",
+    "difficulty": "Hard",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "aif-06",
+    "title": "Describe a single ordinary Tuesday in the year 2045.",
+    "category": "artificial-intelligence-future",
+    "difficulty": "Easy",
+    "challenge_type": "Storytell"
+  },
+  {
+    "slug": "aif-07",
+    "title": "The paradox of synthetic companionship: comfort without vulnerability.",
+    "category": "artificial-intelligence-future",
+    "difficulty": "Hard",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "aif-08",
+    "title": "Which profession will transform the most in the next decade—and why is it not the one people expect?",
+    "category": "artificial-intelligence-future",
+    "difficulty": "Medium",
+    "challenge_type": "Reframe"
+  },
+  {
+    "slug": "aif-09",
+    "title": "If you had a personal AI twin that knew your every preference, what would you forbid it from deciding for you?",
+    "category": "artificial-intelligence-future",
+    "difficulty": "Wildcard",
+    "challenge_type": "Storytell"
+  },
+  {
+    "slug": "aif-10",
+    "title": "Why dead-internet fears miss the real opportunity for smaller, high-trust human communities.",
+    "category": "artificial-intelligence-future",
+    "difficulty": "Medium",
+    "challenge_type": "Reframe"
+  },
+  {
+    "slug": "aif-11",
+    "title": "Should humanity pause frontier capabilities to build safety, or is speed itself a form of defense?",
+    "category": "artificial-intelligence-future",
+    "difficulty": "Hard",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "aif-12",
+    "title": "What human ritual should remain stubbornly un-automated forever?",
+    "category": "artificial-intelligence-future",
+    "difficulty": "Easy",
+    "challenge_type": "Inspire"
+  },
+  {
+    "slug": "aif-13",
+    "title": "The danger of outsourcing our first drafts—and our first thoughts—to machines.",
+    "category": "artificial-intelligence-future",
+    "difficulty": "Medium",
+    "challenge_type": "Persuade"
+  },
+  {
+    "slug": "aif-14",
+    "title": "Convince a skeptical room that the best era of human creativity is still ahead of us, not behind us.",
+    "category": "artificial-intelligence-future",
+    "difficulty": "Wildcard",
+    "challenge_type": "Inspire"
+  },
+  {
+    "slug": "psy-01",
+    "title": "Why we remember the ending of an experience far more vividly than its middle.",
+    "category": "psychology",
+    "difficulty": "Easy",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "psy-02",
+    "title": "The spotlight effect: why almost nobody is paying as much attention to your mistakes as you think.",
+    "category": "psychology",
+    "difficulty": "Easy",
+    "challenge_type": "Inspire"
+  },
+  {
+    "slug": "psy-03",
+    "title": "Why boredom is the secret engine of insight—and why we are terrified of it.",
+    "category": "psychology",
+    "difficulty": "Medium",
+    "challenge_type": "Persuade"
+  },
+  {
+    "slug": "psy-04",
+    "title": "How cognitive dissonance makes smart people defend bad decisions.",
+    "category": "psychology",
+    "difficulty": "Medium",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "psy-05",
+    "title": "The difference between confidence built on competence and confidence built on performance.",
+    "category": "psychology",
+    "difficulty": "Medium",
+    "challenge_type": "Reframe"
+  },
+  {
+    "slug": "psy-06",
+    "title": "Why willpower is an unreliable strategy compared to designing your environment.",
+    "category": "psychology",
+    "difficulty": "Easy",
+    "challenge_type": "Persuade"
+  },
+  {
+    "slug": "psy-07",
+    "title": "The psychology of sunk costs: why walking away feels like losing even when it saves you.",
+    "category": "psychology",
+    "difficulty": "Hard",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "psy-08",
+    "title": "Why we judge ourselves by our intentions, yet judge everyone else by their actions.",
+    "category": "psychology",
+    "difficulty": "Medium",
+    "challenge_type": "Reframe"
+  },
+  {
+    "slug": "psy-09",
+    "title": "How imposter syndrome can be reframed as evidence that you are operating at the edge of your growth.",
+    "category": "psychology",
+    "difficulty": "Easy",
+    "challenge_type": "Inspire"
+  },
+  {
+    "slug": "psy-10",
+    "title": "The paradox of choice: why having forty options leaves us less satisfied than having three.",
+    "category": "psychology",
+    "difficulty": "Medium",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "psy-11",
+    "title": "Explain why humans love being scared in movie theaters but avoid risk in daily life.",
+    "category": "psychology",
+    "difficulty": "Wildcard",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "psy-12",
+    "title": "Is nostalgia a comforting anchor or a subtle trap that keeps us from the present?",
+    "category": "psychology",
+    "difficulty": "Hard",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "psy-13",
+    "title": "The invisible weight of unfinished tasks: why closure matters to the human brain.",
+    "category": "psychology",
+    "difficulty": "Medium",
+    "challenge_type": "Storytell"
+  },
+  {
+    "slug": "psy-14",
+    "title": "Make the case that procrastination is an emotional regulation problem, not a time-management problem.",
+    "category": "psychology",
+    "difficulty": "Hard",
+    "challenge_type": "Persuade"
+  },
+  {
+    "slug": "phi-01",
+    "title": "If you could know the exact date you would achieve your biggest dream, would knowing ruin the journey?",
+    "category": "philosophy",
+    "difficulty": "Medium",
+    "challenge_type": "Reframe"
+  },
+  {
+    "slug": "phi-02",
+    "title": "Is happiness a pursuit, or is it a byproduct of pursuing something larger than yourself?",
+    "category": "philosophy",
+    "difficulty": "Easy",
+    "challenge_type": "Inspire"
+  },
+  {
+    "slug": "phi-03",
+    "title": "The Ship of Theseus in modern life: how much can you change before you are no longer the same person?",
+    "category": "philosophy",
+    "difficulty": "Hard",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "phi-04",
+    "title": "Why Stoicism became wildly popular in the 21st century—and where its limits lie.",
+    "category": "philosophy",
+    "difficulty": "Hard",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "phi-05",
+    "title": "Would you press a button that erases all suffering if it also erases all great art?",
+    "category": "philosophy",
+    "difficulty": "Wildcard",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "phi-06",
+    "title": "What does it actually mean to live a \"well-spent\" day?",
+    "category": "philosophy",
+    "difficulty": "Easy",
+    "challenge_type": "Storytell"
+  },
+  {
+    "slug": "phi-07",
+    "title": "Is objective truth possible in a world filtered through human perception?",
+    "category": "philosophy",
+    "difficulty": "Hard",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "phi-08",
+    "title": "Why constraints and mortality are the very things that give choices their weight.",
+    "category": "philosophy",
+    "difficulty": "Medium",
+    "challenge_type": "Persuade"
+  },
+  {
+    "slug": "phi-09",
+    "title": "Can an action be truly altruistic if it also makes the giver feel good?",
+    "category": "philosophy",
+    "difficulty": "Medium",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "phi-10",
+    "title": "What single belief did you hold five years ago that you now completely disagree with?",
+    "category": "philosophy",
+    "difficulty": "Easy",
+    "challenge_type": "Storytell"
+  },
+  {
+    "slug": "phi-11",
+    "title": "The ethics of luck: how much of success do we truly earn versus inherit?",
+    "category": "philosophy",
+    "difficulty": "Hard",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "phi-12",
+    "title": "Why silence is often wiser than the fastest hot take.",
+    "category": "philosophy",
+    "difficulty": "Easy",
+    "challenge_type": "Persuade"
+  },
+  {
+    "slug": "phi-13",
+    "title": "If an exact duplicate of you walked into the room, what would you learn about yourself in five minutes?",
+    "category": "philosophy",
+    "difficulty": "Wildcard",
+    "challenge_type": "Storytell"
+  },
+  {
+    "slug": "phi-14",
+    "title": "Does progress in science automatically mean progress in wisdom?",
+    "category": "philosophy",
+    "difficulty": "Medium",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "soc-01",
+    "title": "The disappearance of \"third places\"—cafes, parks, and community halls—and what it costs us.",
+    "category": "society-culture",
+    "difficulty": "Medium",
+    "challenge_type": "Persuade"
+  },
+  {
+    "slug": "soc-02",
+    "title": "Why hustle culture fell out of favor, and what replaced it.",
+    "category": "society-culture",
+    "difficulty": "Easy",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "soc-03",
+    "title": "How architecture shapes the way strangers treat one another in a city.",
+    "category": "society-culture",
+    "difficulty": "Medium",
+    "challenge_type": "Reframe"
+  },
+  {
+    "slug": "soc-04",
+    "title": "Are we experiencing a golden age of niche subcultures or the death of shared monoculture?",
+    "category": "society-culture",
+    "difficulty": "Hard",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "soc-05",
+    "title": "Why tipping, dress codes, and unwritten etiquette reveal so much about a society’s values.",
+    "category": "society-culture",
+    "difficulty": "Easy",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "soc-06",
+    "title": "The rise of performative productivity: looking busy versus doing meaningful work.",
+    "category": "society-culture",
+    "difficulty": "Medium",
+    "challenge_type": "Reframe"
+  },
+  {
+    "slug": "soc-07",
+    "title": "What modern convenience would baffle our great-grandparents most—and what would disappoint them?",
+    "category": "society-culture",
+    "difficulty": "Wildcard",
+    "challenge_type": "Storytell"
+  },
+  {
+    "slug": "soc-08",
+    "title": "Why shared meals remain the most resilient technology for building human trust.",
+    "category": "society-culture",
+    "difficulty": "Easy",
+    "challenge_type": "Inspire"
+  },
+  {
+    "slug": "soc-09",
+    "title": "How the speed of modern news turns complex tragedies into fleeting trends.",
+    "category": "society-culture",
+    "difficulty": "Hard",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "soc-10",
+    "title": "Why cities designed for cars feel lonelier than cities designed for walking.",
+    "category": "society-culture",
+    "difficulty": "Medium",
+    "challenge_type": "Persuade"
+  },
+  {
+    "slug": "soc-11",
+    "title": "The unspoken pressure to monetize every hobby—and why some things should stay amateur.",
+    "category": "society-culture",
+    "difficulty": "Easy",
+    "challenge_type": "Persuade"
+  },
+  {
+    "slug": "soc-12",
+    "title": "How language evolves online faster than dictionaries can track—and whether that enriches or flattens expression.",
+    "category": "society-culture",
+    "difficulty": "Medium",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "soc-13",
+    "title": "What makes a neighborhood feel like a community rather than just a collection of addresses?",
+    "category": "society-culture",
+    "difficulty": "Easy",
+    "challenge_type": "Storytell"
+  },
+  {
+    "slug": "soc-14",
+    "title": "If future archaeologists only found your city’s billboards and storefronts, what would they conclude about us?",
+    "category": "society-culture",
+    "difficulty": "Wildcard",
+    "challenge_type": "Reframe"
+  },
+  {
+    "slug": "biz-01",
+    "title": "Why most great companies start by solving an annoyance rather than chasing a grand vision.",
+    "category": "business-entrepreneurship",
+    "difficulty": "Easy",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "biz-02",
+    "title": "The difference between a product people tolerate and a product people evangelize.",
+    "category": "business-entrepreneurship",
+    "difficulty": "Medium",
+    "challenge_type": "Persuade"
+  },
+  {
+    "slug": "biz-03",
+    "title": "Why saying \"no\" to the wrong customers is the hardest—and smartest—growth strategy.",
+    "category": "business-entrepreneurship",
+    "difficulty": "Medium",
+    "challenge_type": "Reframe"
+  },
+  {
+    "slug": "biz-04",
+    "title": "Is \"move fast and break things\" still viable, or has trust become the ultimate moat?",
+    "category": "business-entrepreneurship",
+    "difficulty": "Hard",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "biz-05",
+    "title": "Pitch a boring, unglamorous business that quietly prints money and makes life better.",
+    "category": "business-entrepreneurship",
+    "difficulty": "Wildcard",
+    "challenge_type": "Persuade"
+  },
+  {
+    "slug": "biz-06",
+    "title": "Why company culture is defined by what leaders tolerate, not what they print on posters.",
+    "category": "business-entrepreneurship",
+    "difficulty": "Easy",
+    "challenge_type": "Inspire"
+  },
+  {
+    "slug": "biz-07",
+    "title": "The trap of premature scaling: why growing too fast kills more startups than growing too slow.",
+    "category": "business-entrepreneurship",
+    "difficulty": "Hard",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "biz-08",
+    "title": "How great storytelling turns a commodity into an iconic brand.",
+    "category": "business-entrepreneurship",
+    "difficulty": "Easy",
+    "challenge_type": "Storytell"
+  },
+  {
+    "slug": "biz-09",
+    "title": "Should businesses optimize for shareholder value, customer obsession, or employee longevity?",
+    "category": "business-entrepreneurship",
+    "difficulty": "Hard",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "biz-10",
+    "title": "Why the best customer service moments turn angry users into lifelong advocates.",
+    "category": "business-entrepreneurship",
+    "difficulty": "Easy",
+    "challenge_type": "Storytell"
+  },
+  {
+    "slug": "biz-11",
+    "title": "The hidden value of a \"pre-mortem\": imagining why your project failed before you even launch it.",
+    "category": "business-entrepreneurship",
+    "difficulty": "Medium",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "biz-12",
+    "title": "Why pricing is a signal of positioning, not just a math equation.",
+    "category": "business-entrepreneurship",
+    "difficulty": "Medium",
+    "challenge_type": "Reframe"
+  },
+  {
+    "slug": "biz-13",
+    "title": "What happens when a founder’s identity becomes indistinguishable from their company’s valuation?",
+    "category": "business-entrepreneurship",
+    "difficulty": "Hard",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "biz-14",
+    "title": "You have \\$1,000 and 48 hours to launch a local micro-business. Walk the room through your plan.",
+    "category": "business-entrepreneurship",
+    "difficulty": "Wildcard",
+    "challenge_type": "Persuade"
+  },
+  {
+    "slug": "dev-01",
+    "title": "Why consistency at 70% intensity beats perfectionism at 100% every single time.",
+    "category": "personal-development",
+    "difficulty": "Easy",
+    "challenge_type": "Inspire"
+  },
+  {
+    "slug": "dev-02",
+    "title": "The compound effect of reading twenty pages a day—and why most people quit on day four.",
+    "category": "personal-development",
+    "difficulty": "Easy",
+    "challenge_type": "Persuade"
+  },
+  {
+    "slug": "dev-03",
+    "title": "Why learning how to learn is the single highest-leverage skill you can build.",
+    "category": "personal-development",
+    "difficulty": "Medium",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "dev-04",
+    "title": "How to tell the difference between healthy ambition and toxic comparison.",
+    "category": "personal-development",
+    "difficulty": "Medium",
+    "challenge_type": "Reframe"
+  },
+  {
+    "slug": "dev-05",
+    "title": "The art of starting over: why quitting a misaligned path is a form of courage, not failure.",
+    "category": "personal-development",
+    "difficulty": "Medium",
+    "challenge_type": "Inspire"
+  },
+  {
+    "slug": "dev-06",
+    "title": "Why your calendar reveals your real priorities far more honestly than your mission statement.",
+    "category": "personal-development",
+    "difficulty": "Easy",
+    "challenge_type": "Reframe"
+  },
+  {
+    "slug": "dev-07",
+    "title": "Tell the story of a small failure that quietly redirected your life for the better.",
+    "category": "personal-development",
+    "difficulty": "Easy",
+    "challenge_type": "Storytell"
+  },
+  {
+    "slug": "dev-08",
+    "title": "Why seeking discomfort on purpose makes unexpected crises far easier to handle.",
+    "category": "personal-development",
+    "difficulty": "Medium",
+    "challenge_type": "Persuade"
+  },
+  {
+    "slug": "dev-09",
+    "title": "The myth of \"finding your passion\" versus building mastery first and letting passion follow.",
+    "category": "personal-development",
+    "difficulty": "Hard",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "dev-10",
+    "title": "Why protecting your mornings changes the trajectory of your entire week.",
+    "category": "personal-development",
+    "difficulty": "Easy",
+    "challenge_type": "Persuade"
+  },
+  {
+    "slug": "dev-11",
+    "title": "How to receive harsh feedback without letting your ego hijack the lesson.",
+    "category": "personal-development",
+    "difficulty": "Hard",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "dev-12",
+    "title": "What skill should every adult learn before turning thirty that has nothing to do with their job?",
+    "category": "personal-development",
+    "difficulty": "Wildcard",
+    "challenge_type": "Persuade"
+  },
+  {
+    "slug": "dev-13",
+    "title": "Why rest is not the opposite of productivity—it is the foundation of it.",
+    "category": "personal-development",
+    "difficulty": "Easy",
+    "challenge_type": "Reframe"
+  },
+  {
+    "slug": "dev-14",
+    "title": "Write a 2-minute commencement speech to your 18-year-old self.",
+    "category": "personal-development",
+    "difficulty": "Wildcard",
+    "challenge_type": "Inspire"
+  },
+  {
+    "slug": "rel-01",
+    "title": "Why active listening is rarer—and more attractive—than having the smartest advice in the room.",
+    "category": "relationships",
+    "difficulty": "Easy",
+    "challenge_type": "Persuade"
+  },
+  {
+    "slug": "rel-02",
+    "title": "The art of a genuine apology: what separates accountability from excuse-making.",
+    "category": "relationships",
+    "difficulty": "Medium",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "rel-03",
+    "title": "Why adult friendships require intentionality that school friendships never needed.",
+    "category": "relationships",
+    "difficulty": "Easy",
+    "challenge_type": "Storytell"
+  },
+  {
+    "slug": "rel-04",
+    "title": "How setting clear boundaries actually deepens trust rather than creating distance.",
+    "category": "relationships",
+    "difficulty": "Medium",
+    "challenge_type": "Reframe"
+  },
+  {
+    "slug": "rel-05",
+    "title": "Should couples or close friends ever keep secrets, or is total transparency overrated?",
+    "category": "relationships",
+    "difficulty": "Hard",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "rel-06",
+    "title": "Why small, unannounced gestures matter more than grand annual celebrations.",
+    "category": "relationships",
+    "difficulty": "Easy",
+    "challenge_type": "Inspire"
+  },
+  {
+    "slug": "rel-07",
+    "title": "How to disagree fiercely with someone you love without turning it into a battle to win.",
+    "category": "relationships",
+    "difficulty": "Hard",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "rel-08",
+    "title": "The loneliness of being surrounded by people who only know the curated version of you.",
+    "category": "relationships",
+    "difficulty": "Medium",
+    "challenge_type": "Storytell"
+  },
+  {
+    "slug": "rel-09",
+    "title": "Why curiosity—not compatibility—is what keeps long-term relationships alive.",
+    "category": "relationships",
+    "difficulty": "Medium",
+    "challenge_type": "Reframe"
+  },
+  {
+    "slug": "rel-10",
+    "title": "When is it healthier to repair a strained relationship versus gracefully letting it end?",
+    "category": "relationships",
+    "difficulty": "Hard",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "rel-11",
+    "title": "What is the best piece of relationship advice you ever received—or wish someone had told you sooner?",
+    "category": "relationships",
+    "difficulty": "Easy",
+    "challenge_type": "Storytell"
+  },
+  {
+    "slug": "rel-12",
+    "title": "Why \"I’m fine\" is the most expensive two-word phrase in human communication.",
+    "category": "relationships",
+    "difficulty": "Wildcard",
+    "challenge_type": "Reframe"
+  },
+  {
+    "slug": "rel-13",
+    "title": "How mentorship transforms both the mentor and the mentee in unexpected ways.",
+    "category": "relationships",
+    "difficulty": "Easy",
+    "challenge_type": "Inspire"
+  },
+  {
+    "slug": "rel-14",
+    "title": "Defend the idea that one brutally honest friend is worth ten polite acquaintances.",
+    "category": "relationships",
+    "difficulty": "Wildcard",
+    "challenge_type": "Persuade"
+  },
+  {
+    "slug": "edu-01",
+    "title": "If you could redesign high school from scratch, what subject would you make mandatory for everyone?",
+    "category": "education",
+    "difficulty": "Easy",
+    "challenge_type": "Persuade"
+  },
+  {
+    "slug": "edu-02",
+    "title": "Why memorizing facts in the age of instant search is obsolete—or is foundational memory still vital?",
+    "category": "education",
+    "difficulty": "Medium",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "edu-03",
+    "title": "How standardized testing rewards compliance while penalizing creative leaps.",
+    "category": "education",
+    "difficulty": "Medium",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "edu-04",
+    "title": "Tell the story of a teacher or mentor who changed how you saw yourself.",
+    "category": "education",
+    "difficulty": "Easy",
+    "challenge_type": "Storytell"
+  },
+  {
+    "slug": "edu-05",
+    "title": "Should public speaking and rhetoric be taught as core subjects starting in elementary school?",
+    "category": "education",
+    "difficulty": "Easy",
+    "challenge_type": "Persuade"
+  },
+  {
+    "slug": "edu-06",
+    "title": "Why failure in classrooms is punished when failure in science and business is how breakthroughs happen.",
+    "category": "education",
+    "difficulty": "Medium",
+    "challenge_type": "Reframe"
+  },
+  {
+    "slug": "edu-07",
+    "title": "Is a four-year university degree still the best investment for most 18-year-olds?",
+    "category": "education",
+    "difficulty": "Hard",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "edu-08",
+    "title": "The power of teaching someone else as the fastest way to expose what you do not yet understand.",
+    "category": "education",
+    "difficulty": "Medium",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "edu-09",
+    "title": "Why financial literacy and emotional intelligence belong alongside algebra and literature.",
+    "category": "education",
+    "difficulty": "Easy",
+    "challenge_type": "Persuade"
+  },
+  {
+    "slug": "edu-10",
+    "title": "How curiosity dies when grades become more important than questions.",
+    "category": "education",
+    "difficulty": "Hard",
+    "challenge_type": "Reframe"
+  },
+  {
+    "slug": "edu-11",
+    "title": "What is something you learned outside of any classroom that proved more valuable than a degree?",
+    "category": "education",
+    "difficulty": "Easy",
+    "challenge_type": "Storytell"
+  },
+  {
+    "slug": "edu-12",
+    "title": "Design an exam that tests wisdom and adaptability instead of recall.",
+    "category": "education",
+    "difficulty": "Wildcard",
+    "challenge_type": "Reframe"
+  },
+  {
+    "slug": "edu-13",
+    "title": "Why lifelong learning is no longer a nice hobby—it is basic survival.",
+    "category": "education",
+    "difficulty": "Medium",
+    "challenge_type": "Inspire"
+  },
+  {
+    "slug": "edu-14",
+    "title": "Argue for or against: homework does more harm than good for young students.",
+    "category": "education",
+    "difficulty": "Wildcard",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "sci-01",
+    "title": "Why the most important phrase in science is not \"Eureka!\"—it is \"That’s funny...\"",
+    "category": "science",
+    "difficulty": "Medium",
+    "challenge_type": "Storytell"
+  },
+  {
+    "slug": "sci-02",
+    "title": "What the James Webb Space Telescope teaches us about human perspective and humility.",
+    "category": "science",
+    "difficulty": "Easy",
+    "challenge_type": "Inspire"
+  },
+  {
+    "slug": "sci-03",
+    "title": "Why sleep remains one of biology’s greatest unsolved mysteries—and why we ignore it at our peril.",
+    "category": "science",
+    "difficulty": "Easy",
+    "challenge_type": "Persuade"
+  },
+  {
+    "slug": "sci-04",
+    "title": "Should humanity invest billions in Mars colonization while Earth’s oceans remain largely unexplored?",
+    "category": "science",
+    "difficulty": "Medium",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "sci-05",
+    "title": "How CRISPR and gene editing force us to draw a line between curing disease and designing humans.",
+    "category": "science",
+    "difficulty": "Hard",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "sci-06",
+    "title": "Explain a complex scientific concept—like entropy, evolution, or gravity—using only everyday metaphors.",
+    "category": "science",
+    "difficulty": "Wildcard",
+    "challenge_type": "Reframe"
+  },
+  {
+    "slug": "sci-07",
+    "title": "Why basic curiosity-driven research—with no immediate profit—creates the biggest breakthroughs.",
+    "category": "science",
+    "difficulty": "Medium",
+    "challenge_type": "Persuade"
+  },
+  {
+    "slug": "sci-08",
+    "title": "The Fermi Paradox: if the universe is so vast, where is everybody?",
+    "category": "science",
+    "difficulty": "Hard",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "sci-09",
+    "title": "How the placebo effect proves that belief can physically alter human biology.",
+    "category": "science",
+    "difficulty": "Medium",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "sci-10",
+    "title": "If you could fund one moonshot scientific mission for the next 20 years, what would it be?",
+    "category": "science",
+    "difficulty": "Easy",
+    "challenge_type": "Inspire"
+  },
+  {
+    "slug": "sci-11",
+    "title": "Why science communication matters just as much as the lab work itself.",
+    "category": "science",
+    "difficulty": "Medium",
+    "challenge_type": "Persuade"
+  },
+  {
+    "slug": "sci-12",
+    "title": "What would change in society tomorrow if humans routinely lived to 150 years old?",
+    "category": "science",
+    "difficulty": "Hard",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "sci-13",
+    "title": "How bacteria and fungi quietly run the ecosystems we take credit for.",
+    "category": "science",
+    "difficulty": "Easy",
+    "challenge_type": "Reframe"
+  },
+  {
+    "slug": "sci-14",
+    "title": "You are briefing the UN on first contact with microbial life on Europa. Deliver your 2-minute opening statement.",
+    "category": "science",
+    "difficulty": "Wildcard",
+    "challenge_type": "Storytell"
+  },
+  {
+    "slug": "env-01",
+    "title": "Why climate optimism—rooted in real engineering and policy—is more effective than doom.",
+    "category": "environment",
+    "difficulty": "Medium",
+    "challenge_type": "Inspire"
+  },
+  {
+    "slug": "env-02",
+    "title": "Individual recycling versus corporate accountability: where should our energy actually go?",
+    "category": "environment",
+    "difficulty": "Medium",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "env-03",
+    "title": "What happens to a city when we bring wild nature back into the concrete grid?",
+    "category": "environment",
+    "difficulty": "Easy",
+    "challenge_type": "Storytell"
+  },
+  {
+    "slug": "env-04",
+    "title": "The hidden environmental footprint of fast fashion and disposable culture.",
+    "category": "environment",
+    "difficulty": "Easy",
+    "challenge_type": "Persuade"
+  },
+  {
+    "slug": "env-05",
+    "title": "Why clean nuclear energy deserves a second look in the race to decarbonize.",
+    "category": "environment",
+    "difficulty": "Hard",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "env-06",
+    "title": "How indigenous land stewardship offers solutions modern forestry is only now rediscovering.",
+    "category": "environment",
+    "difficulty": "Hard",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "env-07",
+    "title": "If clean water became visibly scarce in your city tomorrow, what would change in the first 72 hours?",
+    "category": "environment",
+    "difficulty": "Medium",
+    "challenge_type": "Storytell"
+  },
+  {
+    "slug": "env-08",
+    "title": "Why repairing what we own is a radical act in a throwaway economy.",
+    "category": "environment",
+    "difficulty": "Easy",
+    "challenge_type": "Persuade"
+  },
+  {
+    "slug": "env-09",
+    "title": "Can endless economic growth coexist with a finite planet?",
+    "category": "environment",
+    "difficulty": "Hard",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "env-10",
+    "title": "How protecting local biodiversity starts in backyards, balconies, and neighborhood parks.",
+    "category": "environment",
+    "difficulty": "Easy",
+    "challenge_type": "Inspire"
+  },
+  {
+    "slug": "env-11",
+    "title": "The geopolitics of rare earth minerals: the clean-energy transition’s quiet dilemma.",
+    "category": "environment",
+    "difficulty": "Hard",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "env-12",
+    "title": "Pitch a city ordinance that would cut waste in half without making citizens miserable.",
+    "category": "environment",
+    "difficulty": "Wildcard",
+    "challenge_type": "Persuade"
+  },
+  {
+    "slug": "env-13",
+    "title": "Why spending twenty minutes in a forest measurably resets the human nervous system.",
+    "category": "environment",
+    "difficulty": "Easy",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "env-14",
+    "title": "Speak as the voice of a 500-year-old tree watching a modern city grow around it.",
+    "category": "environment",
+    "difficulty": "Wildcard",
+    "challenge_type": "Storytell"
+  },
+  {
+    "slug": "cre-01",
+    "title": "Why tight constraints—a small budget, a short deadline, three colors—unlock better ideas than total freedom.",
+    "category": "creativity",
+    "difficulty": "Easy",
+    "challenge_type": "Persuade"
+  },
+  {
+    "slug": "cre-02",
+    "title": "The myth of the lone genius: why almost every great breakthrough is a remix of prior work.",
+    "category": "creativity",
+    "difficulty": "Medium",
+    "challenge_type": "Reframe"
+  },
+  {
+    "slug": "cre-03",
+    "title": "Why bad first drafts are the price of admission for anything worth making.",
+    "category": "creativity",
+    "difficulty": "Easy",
+    "challenge_type": "Inspire"
+  },
+  {
+    "slug": "cre-04",
+    "title": "How fear of looking foolish quietly kills more creative ideas than lack of talent ever will.",
+    "category": "creativity",
+    "difficulty": "Medium",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "cre-05",
+    "title": "Why cross-pollinating two unrelated fields—like cooking and coding—produces original work.",
+    "category": "creativity",
+    "difficulty": "Medium",
+    "challenge_type": "Storytell"
+  },
+  {
+    "slug": "cre-06",
+    "title": "Does commercial success corrupt artistic integrity, or does an audience sharpen the craft?",
+    "category": "creativity",
+    "difficulty": "Hard",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "cre-07",
+    "title": "Why the shower, a long walk, and the moment before sleep are where your best ideas live.",
+    "category": "creativity",
+    "difficulty": "Easy",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "cre-08",
+    "title": "The difference between \"making something new\" and \"making something true.\"",
+    "category": "creativity",
+    "difficulty": "Hard",
+    "challenge_type": "Reframe"
+  },
+  {
+    "slug": "cre-09",
+    "title": "Why every adult should keep a creative practice they have zero intention of ever monetizing.",
+    "category": "creativity",
+    "difficulty": "Easy",
+    "challenge_type": "Persuade"
+  },
+  {
+    "slug": "cre-10",
+    "title": "Invent a brand-new museum exhibit on the spot and walk the audience through its three rooms.",
+    "category": "creativity",
+    "difficulty": "Wildcard",
+    "challenge_type": "Storytell"
+  },
+  {
+    "slug": "cre-11",
+    "title": "How taste develops faster than skill—and why that gap frustrates beginners.",
+    "category": "creativity",
+    "difficulty": "Medium",
+    "challenge_type": "Inspire"
+  },
+  {
+    "slug": "cre-12",
+    "title": "Why finishing a mediocre project teaches you ten times more than abandoning a brilliant one.",
+    "category": "creativity",
+    "difficulty": "Medium",
+    "challenge_type": "Persuade"
+  },
+  {
+    "slug": "cre-13",
+    "title": "Can rules and checklists coexist with wild imagination?",
+    "category": "creativity",
+    "difficulty": "Hard",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "cre-14",
+    "title": "Describe your favorite song, film, or painting to someone who has never experienced that medium.",
+    "category": "creativity",
+    "difficulty": "Wildcard",
+    "challenge_type": "Storytell"
+  },
+  {
+    "slug": "ldr-01",
+    "title": "Why the best leaders absorb blame and pass credit—and why the worst do the exact opposite.",
+    "category": "leadership",
+    "difficulty": "Easy",
+    "challenge_type": "Inspire"
+  },
+  {
+    "slug": "ldr-02",
+    "title": "The difference between being the loudest voice in the room and being the most trusted voice.",
+    "category": "leadership",
+    "difficulty": "Easy",
+    "challenge_type": "Reframe"
+  },
+  {
+    "slug": "ldr-03",
+    "title": "Why psychological safety is not about being \"nice\"—it is about making candor safe.",
+    "category": "leadership",
+    "difficulty": "Medium",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "ldr-04",
+    "title": "How to make a high-stakes decision when you only have 60% of the information you wish you had.",
+    "category": "leadership",
+    "difficulty": "Hard",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "ldr-05",
+    "title": "Why micromanagement is usually a symptom of fear, not high standards.",
+    "category": "leadership",
+    "difficulty": "Medium",
+    "challenge_type": "Reframe"
+  },
+  {
+    "slug": "ldr-06",
+    "title": "Is charisma an asset or a liability in long-term leadership?",
+    "category": "leadership",
+    "difficulty": "Hard",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "ldr-07",
+    "title": "Tell the story of a leader—at work, in sports, or at home—who earned your respect in one moment.",
+    "category": "leadership",
+    "difficulty": "Easy",
+    "challenge_type": "Storytell"
+  },
+  {
+    "slug": "ldr-08",
+    "title": "Why clarity is the kindest gift a leader can give a team.",
+    "category": "leadership",
+    "difficulty": "Easy",
+    "challenge_type": "Persuade"
+  },
+  {
+    "slug": "ldr-09",
+    "title": "How to lead people who are smarter or more experienced than you in their craft.",
+    "category": "leadership",
+    "difficulty": "Hard",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "ldr-10",
+    "title": "Why saying \"I don’t know, let’s find out\" builds more authority than faking certainty.",
+    "category": "leadership",
+    "difficulty": "Medium",
+    "challenge_type": "Persuade"
+  },
+  {
+    "slug": "ldr-11",
+    "title": "Your team just missed a major deadline and morale is on the floor. Deliver a 2-minute reset speech.",
+    "category": "leadership",
+    "difficulty": "Wildcard",
+    "challenge_type": "Inspire"
+  },
+  {
+    "slug": "ldr-12",
+    "title": "The danger of promoting top individual performers into managers without teaching them to lead.",
+    "category": "leadership",
+    "difficulty": "Medium",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "ldr-13",
+    "title": "When should a leader step in to protect the team, and when should they let the team struggle and learn?",
+    "category": "leadership",
+    "difficulty": "Hard",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "ldr-14",
+    "title": "Why great leadership looks like gardening, not chess.",
+    "category": "leadership",
+    "difficulty": "Wildcard",
+    "challenge_type": "Reframe"
+  },
+  {
+    "slug": "cur-01",
+    "title": "How remote and hybrid work permanently redrew the map of cities, careers, and ambition.",
+    "category": "current-affairs",
+    "difficulty": "Easy",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "cur-02",
+    "title": "The trust deficit in modern media: how should citizens verify truth in an era of synthetic video?",
+    "category": "current-affairs",
+    "difficulty": "Hard",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "cur-03",
+    "title": "Why housing affordability has become the defining generational issue of our time.",
+    "category": "current-affairs",
+    "difficulty": "Medium",
+    "challenge_type": "Persuade"
+  },
+  {
+    "slug": "cur-04",
+    "title": "Should social media platforms be regulated like public utilities or treated as private publishers?",
+    "category": "current-affairs",
+    "difficulty": "Hard",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "cur-05",
+    "title": "The four-day workweek: a realistic evolution of productivity or an economic risk?",
+    "category": "current-affairs",
+    "difficulty": "Easy",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "cur-06",
+    "title": "Why global supply chains are shifting from \"just-in-time\" efficiency to \"just-in-case\" resilience.",
+    "category": "current-affairs",
+    "difficulty": "Hard",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "cur-07",
+    "title": "How the creator economy changed what young people aspire to become.",
+    "category": "current-affairs",
+    "difficulty": "Easy",
+    "challenge_type": "Reframe"
+  },
+  {
+    "slug": "cur-08",
+    "title": "Should countries restrict smartphone use in schools, or teach digital self-regulation instead?",
+    "category": "current-affairs",
+    "difficulty": "Easy",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "cur-09",
+    "title": "The aging population crisis: how societies can turn longevity into an asset rather than a burden.",
+    "category": "current-affairs",
+    "difficulty": "Hard",
+    "challenge_type": "Reframe"
+  },
+  {
+    "slug": "cur-10",
+    "title": "Why public transit investment is one of the highest-return bets a modern city can make.",
+    "category": "current-affairs",
+    "difficulty": "Medium",
+    "challenge_type": "Persuade"
+  },
+  {
+    "slug": "cur-11",
+    "title": "Data privacy as a human right: should personal data be illegal to sell without explicit compensation?",
+    "category": "current-affairs",
+    "difficulty": "Medium",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "cur-12",
+    "title": "How live events—concerts, sports, theater—surged back in value in an all-digital world.",
+    "category": "current-affairs",
+    "difficulty": "Easy",
+    "challenge_type": "Storytell"
+  },
+  {
+    "slug": "cur-13",
+    "title": "What global headline from the past few years will history textbooks spend an entire chapter on?",
+    "category": "current-affairs",
+    "difficulty": "Wildcard",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "cur-14",
+    "title": "Deliver a 2-minute optimistic state-of-the-world address using real trends people overlook.",
+    "category": "current-affairs",
+    "difficulty": "Wildcard",
+    "challenge_type": "Inspire"
+  },
+  {
+    "slug": "abs-01",
+    "title": "If every human came with a visible battery percentage above their head, how would society change?",
+    "category": "abstract-imagination",
+    "difficulty": "Easy",
+    "challenge_type": "Storytell"
+  },
+  {
+    "slug": "abs-02",
+    "title": "You wake up and discover you are the only person on Earth who can remember yesterday. What is your first move?",
+    "category": "abstract-imagination",
+    "difficulty": "Wildcard",
+    "challenge_type": "Storytell"
+  },
+  {
+    "slug": "abs-03",
+    "title": "If colors had flavors and sounds had textures, describe your favorite childhood memory.",
+    "category": "abstract-imagination",
+    "difficulty": "Medium",
+    "challenge_type": "Storytell"
+  },
+  {
+    "slug": "abs-04",
+    "title": "A time capsule will be opened in the year 3000. You may put three everyday objects inside. Defend your choices.",
+    "category": "abstract-imagination",
+    "difficulty": "Easy",
+    "challenge_type": "Persuade"
+  },
+  {
+    "slug": "abs-05",
+    "title": "If silence had a monetary price per minute, who would be the richest and who would be the poorest?",
+    "category": "abstract-imagination",
+    "difficulty": "Hard",
+    "challenge_type": "Reframe"
+  },
+  {
+    "slug": "abs-06",
+    "title": "Imagine gravity reversed for ten seconds every Sunday at noon. How would architecture and sports adapt?",
+    "category": "abstract-imagination",
+    "difficulty": "Wildcard",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "abs-07",
+    "title": "If you could interview any fictional character over coffee, who would it be and what one question would you ask?",
+    "category": "abstract-imagination",
+    "difficulty": "Easy",
+    "challenge_type": "Storytell"
+  },
+  {
+    "slug": "abs-08",
+    "title": "What if dreams were broadcast on a public channel—would people become kinder or more guarded?",
+    "category": "abstract-imagination",
+    "difficulty": "Medium",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "abs-09",
+    "title": "Invent a new holiday the entire world celebrates, complete with its origin story and one strange tradition.",
+    "category": "abstract-imagination",
+    "difficulty": "Easy",
+    "challenge_type": "Inspire"
+  },
+  {
+    "slug": "abs-10",
+    "title": "If you could trade one of your five senses for the ability to hear people’s intentions, would you make the trade?",
+    "category": "abstract-imagination",
+    "difficulty": "Hard",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "abs-11",
+    "title": "Explain the concept of \"time\" to an alien species that experiences past, present, and future all at once.",
+    "category": "abstract-imagination",
+    "difficulty": "Hard",
+    "challenge_type": "Reframe"
+  },
+  {
+    "slug": "abs-12",
+    "title": "You are given a magic elevator that only stops at three moments in your life. Which floors do you visit?",
+    "category": "abstract-imagination",
+    "difficulty": "Medium",
+    "challenge_type": "Storytell"
+  },
+  {
+    "slug": "abs-13",
+    "title": "What would a city built entirely by children—with real physics and budgets—get right that adults missed?",
+    "category": "abstract-imagination",
+    "difficulty": "Medium",
+    "challenge_type": "Inspire"
+  },
+  {
+    "slug": "abs-14",
+    "title": "Argue passionately that the number 7 is objectively superior to every other single-digit number.",
+    "category": "abstract-imagination",
+    "difficulty": "Wildcard",
+    "challenge_type": "Persuade"
+  },
+  {
+    "slug": "con-01",
+    "title": "Is \"work-life balance\" a myth for anyone trying to build something extraordinary?",
+    "category": "controversial-discussions",
+    "difficulty": "Hard",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "con-02",
+    "title": "Should voting be mandatory for all eligible citizens, or is choosing not to vote a valid political statement?",
+    "category": "controversial-discussions",
+    "difficulty": "Medium",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "con-03",
+    "title": "Does cancel culture enforce long-overdue accountability, or does it destroy proportionality and redemption?",
+    "category": "controversial-discussions",
+    "difficulty": "Hard",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "con-04",
+    "title": "Should billionaires exist in a world where basic needs are still unmet?",
+    "category": "controversial-discussions",
+    "difficulty": "Hard",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "con-05",
+    "title": "Is meritocracy a motivating ideal or a comforting story told by winners?",
+    "category": "controversial-discussions",
+    "difficulty": "Hard",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "con-06",
+    "title": "Should anonymity on the internet be abolished to curb harassment, or does anonymity protect free expression?",
+    "category": "controversial-discussions",
+    "difficulty": "Medium",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "con-07",
+    "title": "Are Zoos an outdated form of entertainment or an essential lifeline for endangered species?",
+    "category": "controversial-discussions",
+    "difficulty": "Easy",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "con-08",
+    "title": "Should parents be allowed to share photos and stories of their children on public social media?",
+    "category": "controversial-discussions",
+    "difficulty": "Medium",
+    "challenge_type": "Persuade"
+  },
+  {
+    "slug": "con-09",
+    "title": "Is \"fake it till you make it\" smart confidence-building or dangerous dishonesty?",
+    "category": "controversial-discussions",
+    "difficulty": "Easy",
+    "challenge_type": "Reframe"
+  },
+  {
+    "slug": "con-10",
+    "title": "Should performance-enhancing drugs be allowed in a separate \"open\" division of professional sports?",
+    "category": "controversial-discussions",
+    "difficulty": "Wildcard",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "con-11",
+    "title": "Does extreme wealth inevitably isolate people from empathy?",
+    "category": "controversial-discussions",
+    "difficulty": "Medium",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "con-12",
+    "title": "Should inheritance be heavily taxed to level the starting line for every generation?",
+    "category": "controversial-discussions",
+    "difficulty": "Hard",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "con-13",
+    "title": "Defend an unpopular opinion you genuinely hold—about food, art, work, or life—in two minutes.",
+    "category": "controversial-discussions",
+    "difficulty": "Wildcard",
+    "challenge_type": "Persuade"
+  },
+  {
+    "slug": "con-14",
+    "title": "Is radical honesty always kinder than a polite white lie?",
+    "category": "controversial-discussions",
+    "difficulty": "Easy",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "hum-01",
+    "title": "Convince the room that socks disappearing in the laundry is an organized conspiracy.",
+    "category": "humor-fun",
+    "difficulty": "Easy",
+    "challenge_type": "Persuade"
+  },
+  {
+    "slug": "hum-02",
+    "title": "Narrate your morning routine as if it were a wildlife documentary.",
+    "category": "humor-fun",
+    "difficulty": "Easy",
+    "challenge_type": "Storytell"
+  },
+  {
+    "slug": "hum-03",
+    "title": "Pineapple on pizza: deliver the closing argument as if a life sentence depended on it.",
+    "category": "humor-fun",
+    "difficulty": "Medium",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "hum-04",
+    "title": "Give a rousing motivational speech to a houseplant that has stopped trying.",
+    "category": "humor-fun",
+    "difficulty": "Easy",
+    "challenge_type": "Inspire"
+  },
+  {
+    "slug": "hum-05",
+    "title": "Break down the unwritten rules of elevator etiquette like a seasoned anthropologist.",
+    "category": "humor-fun",
+    "difficulty": "Medium",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "hum-06",
+    "title": "Pitch \"doing absolutely nothing\" as the next billion-dollar wellness startup.",
+    "category": "humor-fun",
+    "difficulty": "Hard",
+    "challenge_type": "Persuade"
+  },
+  {
+    "slug": "hum-07",
+    "title": "Tell the story of the worst gift you ever received, and how you pretended to love it.",
+    "category": "humor-fun",
+    "difficulty": "Easy",
+    "challenge_type": "Storytell"
+  },
+  {
+    "slug": "hum-08",
+    "title": "Reframe procrastination as an advanced project-management methodology.",
+    "category": "humor-fun",
+    "difficulty": "Medium",
+    "challenge_type": "Reframe"
+  },
+  {
+    "slug": "hum-09",
+    "title": "You are a cat applying for the job of household manager. Deliver your interview pitch.",
+    "category": "humor-fun",
+    "difficulty": "Wildcard",
+    "challenge_type": "Persuade"
+  },
+  {
+    "slug": "hum-10",
+    "title": "Is a hot dog a sandwich? Take a side and defend it with complete seriousness.",
+    "category": "humor-fun",
+    "difficulty": "Medium",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "hum-11",
+    "title": "Explain why the phrase \"we should catch up soon\" almost never leads to catching up.",
+    "category": "humor-fun",
+    "difficulty": "Easy",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "hum-12",
+    "title": "Narrate a routine trip to the grocery store as an epic fantasy quest.",
+    "category": "humor-fun",
+    "difficulty": "Hard",
+    "challenge_type": "Storytell"
+  },
+  {
+    "slug": "hum-13",
+    "title": "Deliver a heartfelt eulogy for a phone charger that finally stopped working.",
+    "category": "humor-fun",
+    "difficulty": "Medium",
+    "challenge_type": "Inspire"
+  },
+  {
+    "slug": "hum-14",
+    "title": "Argue that Monday deserves a public apology and a second chance.",
+    "category": "humor-fun",
+    "difficulty": "Easy",
+    "challenge_type": "Persuade"
+  },
+  {
+    "slug": "hum-15",
+    "title": "Analyze the group chat that goes silent the moment someone asks who is paying.",
+    "category": "humor-fun",
+    "difficulty": "Hard",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "hum-16",
+    "title": "Describe your last video call from the point of view of your webcam.",
+    "category": "humor-fun",
+    "difficulty": "Wildcard",
+    "challenge_type": "Storytell"
+  },
+  {
+    "slug": "hum-17",
+    "title": "Convince a panel of investors that naps should be a paid company benefit.",
+    "category": "humor-fun",
+    "difficulty": "Medium",
+    "challenge_type": "Persuade"
+  },
+  {
+    "slug": "hum-18",
+    "title": "Cereal first or milk first? Settle it once and for all.",
+    "category": "humor-fun",
+    "difficulty": "Easy",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "hum-19",
+    "title": "Reframe getting hopelessly lost as the purest form of travel.",
+    "category": "humor-fun",
+    "difficulty": "Hard",
+    "challenge_type": "Reframe"
+  },
+  {
+    "slug": "hum-20",
+    "title": "Tell the origin story of the one chair in your home that only ever holds clothes.",
+    "category": "humor-fun",
+    "difficulty": "Medium",
+    "challenge_type": "Storytell"
+  },
+  {
+    "slug": "hum-21",
+    "title": "Give a wedding toast for two people who met while arguing in a comment section.",
+    "category": "humor-fun",
+    "difficulty": "Wildcard",
+    "challenge_type": "Inspire"
+  },
+  {
+    "slug": "hum-22",
+    "title": "Reframe burning dinner as a bold culinary experiment the world was not ready for.",
+    "category": "humor-fun",
+    "difficulty": "Easy",
+    "challenge_type": "Reframe"
+  },
+  {
+    "slug": "hum-23",
+    "title": "Explain the science, as you imagine it, of why the other queue always moves faster.",
+    "category": "humor-fun",
+    "difficulty": "Medium",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "hum-24",
+    "title": "Should \"reply all\" require a licence? Argue the case for regulation.",
+    "category": "humor-fun",
+    "difficulty": "Hard",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "hum-25",
+    "title": "Rally a team of exhausted office printers before the busiest day of the year.",
+    "category": "humor-fun",
+    "difficulty": "Easy",
+    "challenge_type": "Inspire"
+  },
+  {
+    "slug": "hum-26",
+    "title": "Present a formal performance review of your own alarm clock.",
+    "category": "humor-fun",
+    "difficulty": "Wildcard",
+    "challenge_type": "Analyze"
+  },
+  {
+    "slug": "hum-27",
+    "title": "Reframe your most embarrassing autocorrect mistake as a stroke of accidental genius.",
+    "category": "humor-fun",
+    "difficulty": "Medium",
+    "challenge_type": "Reframe"
+  },
+  {
+    "slug": "hum-28",
+    "title": "Deliver a presidential-style victory speech after finally assembling flat-pack furniture.",
+    "category": "humor-fun",
+    "difficulty": "Hard",
+    "challenge_type": "Inspire"
+  },
+  {
+    "slug": "hum-29",
+    "title": "Aliens have landed and asked to be taken to our leader. Argue for who we should actually send.",
+    "category": "humor-fun",
+    "difficulty": "Wildcard",
+    "challenge_type": "Debate"
+  },
+  {
+    "slug": "hum-30",
+    "title": "Narrate the dramatic inner life of a shopping trolley with one wobbly wheel.",
+    "category": "humor-fun",
+    "difficulty": "Hard",
+    "challenge_type": "Storytell"
+  }
+]

@@ -1,0 +1,66 @@
+# Production stack for a single VPS: PostgreSQL + API behind your TLS reverse proxy.
+#
+#   cp .env.example .env      # then set every value marked REQUIRED
+#   docker compose -f docker-compose.prod.yml up -d --build
+#
+# Differences from docker-compose.yml (development):
+#   * no default secrets: the stack refuses to start until they are set
+#   * PostgreSQL is not published on any host port
+#   * the API runs as a DML-only database role; migrations use a separate owner role
+#   * the API listens on loopback only; put Caddy/nginx/Traefik in front for HTTPS
+#
+# Using a managed PostgreSQL instead? Delete the `db` service, create the two
+# roles with the SQL in scripts/init-db-roles.sh, and point DATABASE_URL /
+# MIGRATION_DATABASE_URL at it.
+name: spin-speak-prod
+
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-postgres}                       # admin: init + backups only
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB:-spin_speak}
+      MIGRATOR_DB_PASSWORD: ${MIGRATOR_DB_PASSWORD:?set MIGRATOR_DB_PASSWORD}
+      APP_DB_PASSWORD: ${APP_DB_PASSWORD:?set APP_DB_PASSWORD}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./scripts/init-db-roles.sh:/docker-entrypoint-initdb.d/10-roles.sh:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  api:
+    build:
+      context: .
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      APP_ENV: production
+      DATABASE_URL: postgresql+asyncpg://spin_app:${APP_DB_PASSWORD}@db:5432/${POSTGRES_DB:-spin_speak}
+      MIGRATION_DATABASE_URL: postgresql+asyncpg://spin_migrator:${MIGRATOR_DB_PASSWORD}@db:5432/${POSTGRES_DB:-spin_speak}
+      JWT_SECRET: ${JWT_SECRET:?set JWT_SECRET}
+      ACCESS_TOKEN_EXPIRE_MINUTES: ${ACCESS_TOKEN_EXPIRE_MINUTES:-15}
+      REFRESH_TOKEN_EXPIRE_DAYS: ${REFRESH_TOKEN_EXPIRE_DAYS:-30}
+      CORS_ORIGINS: ${CORS_ORIGINS:?set CORS_ORIGINS to your frontend origin}
+      RATE_LIMIT_ENABLED: "true"
+      RATE_LIMIT_AUTH_PER_MINUTE: ${RATE_LIMIT_AUTH_PER_MINUTE:-10}
+      DOCS_ENABLED: ${DOCS_ENABLED:-true}
+      SEED_ON_START: ${SEED_ON_START:-true}
+      WEB_CONCURRENCY: ${WEB_CONCURRENCY:-2}
+      # Who may set X-Forwarded-For/-Proto (needed for per-client rate limits).
+      # "*" is safe ONLY because the port below is bound to loopback, so the
+      # host's reverse proxy is the only possible peer (it arrives via the
+      # Docker bridge gateway, not 127.0.0.1). If you publish the port any
+      # other way, set this to the proxy's exact address.
+      FORWARDED_ALLOW_IPS: ${FORWARDED_ALLOW_IPS:-*}
+    ports:
+      - "127.0.0.1:${API_PORT:-8000}:8000"    # loopback only; the proxy terminates TLS
+
+volumes:
+  pgdata:
