@@ -1,0 +1,341 @@
+/* SPIN & SPEAK landing: styles for the interactive layer (see interactive.js).
+   Uses the tokens from landing.css. Every rule here is scoped to a state the
+   script adds (.is-live, .has-spot, ...) or to an element the script creates,
+   so the page without script is untouched. */
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+:where(.rw, .app, .lens-grid, .lens-demo, .chip-row, .samples) :focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* ------------------------------------------------------------ 1. roller */
+/* The static frame fades out at the fold; a working roller has to be fully
+   reachable, so the hero grows to fit it and the fade is lifted. */
+.hero.has-live-roller { height: auto; min-height: 100svh; }
+.hero__frame.is-live {
+  -webkit-mask-image: none;
+  mask-image: none;
+  flex: 0 0 auto;
+  padding-bottom: var(--s-6);
+  border-bottom: 1px solid var(--rule);
+  border-radius: var(--r-lg);
+  margin-bottom: var(--s-6);
+}
+
+.rw.is-live .rw__strip { animation: none; }
+
+.rw.is-live .rw__row {
+  transition: color 220ms var(--ease), filter 260ms var(--ease);
+}
+.rw.is-live .rw__row.is-landed { color: var(--ink); }
+
+/* Speed reads as a soft vertical smear while the roller is travelling fast. */
+.rw.is-spinning .rw__row { filter: blur(1.6px); color: var(--muted); }
+.rw.is-spinning .rw__band { border-bottom-color: var(--ink); }
+.rw__band { transition: border-color 300ms var(--ease); }
+
+button.rw__spin {
+  border: 0;
+  cursor: pointer;
+  transition: transform var(--m-press) var(--ease), opacity var(--m-in) var(--ease);
+}
+button.rw__spin:active { transform: scale(0.97); }
+button.rw__spin:disabled { cursor: progress; opacity: 0.72; }
+button.rw__spin svg { transition: transform 300ms var(--ease); }
+button.rw__spin:disabled svg { transform: rotate(90deg); }
+
+.rw__mins button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: 1px solid var(--rule);
+  border-radius: var(--r-btn);
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  cursor: pointer;
+  transition: background-color var(--m-in) var(--ease), color var(--m-in) var(--ease),
+    border-color var(--m-in) var(--ease);
+}
+.rw__mins button.is-on { border-color: var(--ink); background: var(--ink); color: var(--bg); }
+
+.rw__funny {
+  height: 30px;
+  padding: 0 var(--s-3);
+  border: 1px solid var(--rule);
+  border-radius: var(--r-btn);
+  background: transparent;
+  color: var(--muted);
+  font: 500 12px / 1 var(--font-text);
+  cursor: pointer;
+  transition: background-color var(--m-in) var(--ease), color var(--m-in) var(--ease),
+    border-color var(--m-in) var(--ease);
+}
+.rw__funny[aria-pressed='true'] {
+  border-color: var(--accent);
+  color: var(--ink);
+  background: rgba(229, 72, 46, 0.16);
+}
+
+.rw__dock { flex-wrap: wrap; row-gap: var(--s-3); }
+
+.rw__after {
+  margin: 0;
+  padding: 0 var(--s-4) var(--s-4);
+  text-align: center;
+  font: 400 13px / 1.3 var(--font-text);
+  color: var(--muted);
+  animation: land-in 320ms var(--ease-enter) both;
+}
+.rw__after[hidden] { display: none; }
+.rw__after-link {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-underline-offset: 4px;
+}
+
+@keyframes land-in {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: none; }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .rw__mins button:hover,
+  .rw__funny:hover { color: var(--ink); border-color: var(--rule-strong); }
+  .rw__after-link:hover { color: var(--accent); }
+}
+
+.rw__pause[hidden] { display: none; }
+
+/* A spotlight that follows the pointer across the hero frame. */
+.hero__frame.has-spot::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(
+    340px circle at var(--mx, 50%) var(--my, 0%),
+    rgba(229, 72, 46, 0.13),
+    transparent 70%
+  );
+  pointer-events: none;
+}
+
+/* ------------------------------------------------------------ 2. stage */
+.app.is-live .sw__item {
+  cursor: pointer;
+  transition: background-color var(--m-in) var(--ease);
+}
+.app.is-live .sw__clock { font-variant-numeric: tabular-nums; transition: color 300ms var(--ease); }
+.app.is-live .sw__track i { transition: width 900ms linear; }
+.app.is-live.is-urgent .sw__clock,
+.app.is-live.is-done .sw__clock { color: var(--accent); }
+
+button.sw__pill {
+  white-space: nowrap;
+  font-family: var(--font-text);
+  cursor: pointer;
+  transition: transform var(--m-press) var(--ease), background-color var(--m-in) var(--ease);
+}
+button.sw__pill--line { background: transparent; }
+button.sw__pill--fill { border: 0; }
+button.sw__pill:active { transform: scale(0.97); }
+
+.sw__note {
+  margin: var(--s-4) 0 0;
+  min-height: 1.4em;
+  font: 400 12px / 1.4 var(--font-mono);
+  color: var(--muted);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .app.is-live .sw__item:hover { background: rgba(250, 248, 245, 0.04); }
+  button.sw__pill--line:hover { background: rgba(250, 248, 245, 0.06); }
+}
+
+/* ------------------------------------------------------------ 3. lenses */
+/* These two sections gain content, so they may grow past one screen. */
+#lenses, #topics { height: auto; min-height: calc(var(--h, 1) * 100svh); }
+
+.lens-demo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--s-2) var(--s-4);
+  margin-bottom: var(--s-5);
+  padding: var(--s-4) var(--s-5);
+  border: 1px solid var(--rule);
+  border-radius: var(--r-md);
+}
+.lens-demo__label {
+  margin: 0;
+  font: 500 11px / 1 var(--font-mono);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.lens-demo__topic {
+  margin: 0;
+  flex: 1 1 260px;
+  font: var(--display-weight) 26px / 1.15 var(--font-display);
+  letter-spacing: -0.01em;
+}
+.lens-demo__swap {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font: 500 14px / 1 var(--font-text);
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-underline-offset: 4px;
+  cursor: pointer;
+}
+
+.lens-grid.is-live .card {
+  cursor: pointer;
+  transition: border-color var(--m-panel) var(--ease), background-color var(--m-panel) var(--ease),
+    transform var(--m-press) var(--ease);
+}
+.lens-grid.is-live .card:active { transform: scale(0.99); }
+.lens-grid.is-live .card.is-on {
+  border-color: var(--accent);
+  background: linear-gradient(rgba(229, 72, 46, 0.08), rgba(229, 72, 46, 0.02)), var(--surface);
+}
+.lens-grid.is-live .card.is-on .lens-chip { border-color: var(--accent); color: var(--ink); }
+
+/* The opener is always laid out, so choosing a lens never moves the grid. */
+.lens-grid.is-live .card > .lens-line {
+  margin: 0;
+  padding-top: var(--s-3);
+  border-top: 1px solid var(--rule);
+  font: italic var(--display-weight) 19px / 1.3 var(--font-display);
+  color: var(--muted);
+  opacity: 0.38;
+  transition: opacity var(--m-panel) var(--ease), color var(--m-panel) var(--ease);
+}
+.lens-grid.is-live .card.is-on > .lens-line { opacity: 1; color: var(--ink); }
+.lens-grid.is-live .card > p:nth-of-type(2) { color: var(--muted); }
+
+@media (hover: hover) and (pointer: fine) {
+  .lens-grid.is-live .card:hover { border-color: var(--rule-strong); }
+  .lens-grid.is-live .card.is-on:hover { border-color: var(--accent); }
+  .lens-grid.is-live .card:hover > .lens-line { opacity: 0.8; }
+  .lens-demo__swap:hover { color: var(--accent); }
+}
+
+/* ------------------------------------------------------------ 4. topics */
+.chip-row li.has-btn { padding: 0; overflow: hidden; }
+.chip-btn {
+  height: 100%;
+  padding: 0 var(--s-4);
+  border: 0;
+  border-radius: inherit;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  transition: background-color var(--m-in) var(--ease), color var(--m-in) var(--ease);
+}
+.chip-row li.is-on { border-color: var(--inv-ink); background: var(--inv-ink); color: var(--inv-bg); }
+.chip-row li.has-btn { transition: border-color var(--m-in) var(--ease), background-color var(--m-in) var(--ease); }
+.chip-row.has-samples { margin-bottom: var(--s-5); }
+
+.samples {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: end;
+  gap: var(--s-4) var(--s-6);
+  margin-bottom: var(--s-7);
+  padding: var(--s-5);
+  border: 1px solid var(--inv-rule);
+  border-radius: var(--r-md);
+  background: var(--inv-surface);
+}
+.samples__head {
+  grid-column: 1 / -1;
+  margin: 0;
+  font: 500 12px / 1.3 var(--font-mono);
+  color: var(--inv-muted);
+}
+.samples__list {
+  display: grid;
+  gap: var(--s-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.samples__list li { display: grid; gap: 2px; animation: land-in 260ms var(--ease-enter) both; }
+.samples__list li:nth-child(2) { animation-delay: 50ms; }
+.samples__list li:nth-child(3) { animation-delay: 100ms; }
+.samples__topic { font: 500 17px / 1.35 var(--font-text); letter-spacing: -0.015em; }
+.samples__meta { font: 400 11px / 1.3 var(--font-mono); color: var(--inv-muted); }
+.samples__spin {
+  height: 44px;
+  padding: 0 var(--s-5);
+  border: 0;
+  border-radius: var(--r-btn);
+  background: var(--accent);
+  color: var(--accent-ink);
+  font: 500 15px / 1 var(--font-text);
+  white-space: nowrap;
+  cursor: pointer;
+  transition: transform var(--m-press) var(--ease);
+}
+.samples__spin:active { transform: scale(0.97); }
+
+@media (hover: hover) and (pointer: fine) {
+  .chip-row li.has-btn:not(.is-on):hover { border-color: var(--inv-ink); }
+}
+
+/* ------------------------------------------------------------ small screens */
+@media (max-width: 639px) {
+  .rw__funny { height: 30px; }
+  .lens-demo { padding: var(--s-4); }
+  .lens-demo__topic { font-size: 22px; flex-basis: 100%; }
+  .lens-grid.is-live .card > .lens-line { font-size: 17px; }
+  .samples { grid-template-columns: 1fr; padding: var(--s-4); }
+  .samples__topic { font-size: 15px; }
+  .samples__spin { width: 100%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rw__after,
+  .samples__list li { animation: none; }
+  .rw.is-live .rw__row,
+  .app.is-live .sw__track i,
+  .lens-grid.is-live .card,
+  .lens-grid.is-live .card > .lens-line { transition: none; }
+}
+
+/* Labels on the light section take the light section's ink (they inherited the
+   dark page's ink and disappeared against the cream ground). */
+.section--inverse .t-label { color: var(--inv-ink); }
+
+/* Touch: every control the script adds gets a 44px target. */
+@media (pointer: coarse) {
+  .rw__mins button { width: 44px; height: 44px; }
+  .rw__funny, button.rw__spin { height: 44px; }
+  .rw__after-link { display: inline-block; padding: 12px 0; }
+  .lens-demo__swap { min-height: 44px; }
+  /* 46px outside so the button inside the 1px border is a full 44px. */
+  .chip-row li.has-btn { height: 46px; }
+  button.sw__pill { min-height: 44px; }
+  .rw.is-live .rw__mins em { display: none; }
+}
